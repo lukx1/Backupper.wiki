@@ -1,2 +1,2 @@
-OCI - One click introduction
-DS  - DaemonSettings
+* OCI - One click introduction
+* DS  - DaemonSettings
