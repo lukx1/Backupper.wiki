@@ -1,5 +1,9 @@
 Tasky dovolují Daemonům vykonává zálohovací úlohy. Není žádné omezení na to kolik tasků jeden daemon může mít ani jaké musí být.
 
+## Kde jsou tasky
+Stránka pro tvoření a modifikaci tasků se nachází v sekci Daemons, která je přístupná buď skrz hlavičku každé stránky, či Admin Panel pod jménem Daemon List. Uvnitř stránky Daemonů stačí kliknout na Show Tasks. Zde jsou viditelné tasky patřící vybranému Daemonovi a je zde i možnost vytvořit nové
+![Kde najít tasky](https://github.com/lukx1/Backupper/blob/master/docs/Wiki/Pics/Finalni/KdeNajitTasky.png)
+
 ## Jak přidat task Daemonovi
 Daemonovi lze přidat task na Daemons stránce(AdminDaemons) kliknutím na Show Tasks a poté klikáním na New Task. Task se však neskládá pouze z informací uvedených v meny na tvorbu nového tasku.
 ![Daemon](https://github.com/lukx1/Backupper/blob/master/docs/Wiki/Pics/Finalni/JakVytvoritDaemona.png)
@@ -36,6 +40,8 @@ Značí kdy bude záloha provedena.
 * StartTime - Kdy má proběhnout první(popřípadě i poslední) záloha
 * EndTime - Kdy má zálohování skončit
 * Repeat - Zda se má zálohování, s časem v rozmezí mezi StartTime a EndTime opakovat
+Vzoroví obrázek pro nastavení času
+![Cas](https://github.com/lukx1/Backupper/blob/master/docs/Wiki/Pics/Finalni/JakNastavitCas.png)
 
 ### Credentials
 Informace pro připojení se na žádanou lokaci
