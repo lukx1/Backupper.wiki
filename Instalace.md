@@ -50,12 +50,15 @@ Spusťte WebSetup a následujte instrukce. Backupper se zobrazí v IIS Manageru.
 
 ## 5. Nastavení Backupper serveru
 Pokud používáte plnou verzi Backupperu (takovou,která není beta/alfa), poté se připojte na serveru pomocí webového prohlížeče(Pokud jste v IIS nastavili vazbu na server.cz a port 3393 poté napište http://server.cz:3393).Následujte instrukce na obrazovce pro první spušťění.
+
 Pokud používáte beta či alfa verzi v C:\Users\<USERNAME>\AppData\Local\Backupper je vytvořte soubor SQLConnect.ini s
 následujícím formátem
-`server=[]`
-`database=[]`
-`userid=[]`
-`password=[]`
+```
+server=[]
+database=[]
+userid=[]
+password=[]
+```
 kde [] je nahrazeno údaji pro připojení k MySQL databázi.
 Ověřte funkčnost tím, že se přihlásíte. Klikněte na odkaz Admin a zadejte `Server` jako jméno a `123456` jako heslo. Poté co jste přihlášen, vstupte do sekce Users a u uživatele Server klikněte na Edit a změňte heslo. Je doporučeno vytvořit nového uživatele s novým heslem a nevyužívat server pro vytváření daemonů.
 
